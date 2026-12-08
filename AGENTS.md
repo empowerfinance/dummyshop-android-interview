@@ -7,12 +7,17 @@ DummyShop is a Jetpack Compose app split into Gradle modules. Follow these rules
 | Kind | Modules | May depend on |
 | --- | --- | --- |
 | App shell | `:app` | Anything |
-| Feature | `:feature:products`, `:feature:cart` | Foundation modules only |
+| Feature | `:feature:products`, `:feature:cart` | Foundation modules, and another feature's `-data` module |
+| Feature data | `:feature:<name>-data` (none yet) | Foundation modules only |
 | Foundation | `:core:analytics`, `:core:arch`, `:core:networking`, `:design-system` | Libraries only, not other modules |
 
 - A feature never depends on another feature, and nothing depends on `:app`.
+- If a feature truly needs another feature's data, split that data (its API, models and store) into a
+  `:feature:<name>-data` module. The owning feature and the feature that needs it both depend on the
+  `-data` module, never on each other. Don't split a feature until another feature needs its data.
 - Put new code in the module that owns it. `:app` only wires features together (navigation, Hilt).
 - Each feature has one public entry point, `<Feature>Navigation`. Everything else in a feature is `internal`.
+  A `-data` module's public API is only what other features use; everything else in it is `internal`.
 - Each feature binds its own dependencies in a Hilt module inside the feature.
 
 ## ViewModels
