@@ -1,0 +1,18 @@
+# Android/Gradle
+.gradle/
+build/
+**/build/
+
+# Local config
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Mac
+.DS_Store
+
+
+# Kotlin
+.kotlin/
