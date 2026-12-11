@@ -41,10 +41,13 @@ In Android Studio, open **Settings → Languages & Frameworks → Android SDK** 
   On Windows, also **Android Emulator hypervisor driver** (or turn on Windows Hypervisor Platform in
   Windows Features), and **Google USB Driver** if you'll use a Pixel device.
 
-### 3. Gradle 8.13
+### 3. Gradle 8.13 (optional)
 
-The project builds with Gradle 8.13 through the Gradle wrapper. To download it ahead of time, install
-any version of Gradle, then use it to fetch 8.13 into Gradle's cache.
+The project builds with Gradle 8.13 through the Gradle wrapper, which downloads it on the first sync
+if it isn't already on your machine. This step is optional: it saves a minute or two in the
+interview by downloading Gradle 8.13 ahead of time. If you'd rather not install Gradle, skip it.
+
+To do it, install any version of Gradle, then use it to fetch 8.13 into Gradle's cache.
 
 **macOS or Linux.** Install Gradle with `brew install gradle` (macOS) or `sdk install gradle`
 ([SDKMAN!](https://sdkman.io)), then run in a terminal:
@@ -88,7 +91,7 @@ Installed and signed in, with any IDE plugins set up.
 
 - [ ] Android Studio Narwhal or newer, with JDK 17 or 21
 - [ ] Android SDK Platform 35 and Build-Tools 35.0.0 installed
-- [ ] The Gradle 8.13 warm-up command prints `Gradle 8.13`
+- [ ] Optional: the Gradle 8.13 warm-up command prints `Gradle 8.13`
 - [ ] An emulator that boots, or a device Android Studio can see
 - [ ] Git installed (Git for Windows on Windows), and able to clone from GitHub
 - [ ] AI tools signed in, if you're using them
