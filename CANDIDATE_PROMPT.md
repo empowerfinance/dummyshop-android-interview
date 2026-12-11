@@ -11,19 +11,9 @@ the interview so we can plan the time. If you use AI, we'll ask you to explain t
 
 ## Before the interview
 
-Please have this working before you join. Setup problems eat into your time.
-
-- [ ] Android Studio (recent stable) with JDK 17 and the Android SDK
-- [ ] An emulator or device
-- [ ] This repository cloned, opened in Android Studio and synced. There's no need to fork it
-- [ ] The app builds and launches. It's fine if it doesn't work correctly yet
-- [ ] `./gradlew testDebugUnitTest` runs. Some tests fail; that's expected
-- [ ] Your AI tools set up and signed in, if you're using them
-
-If Gradle can't find your Android SDK, create `local.properties` (it's gitignored) containing
-`sdk.dir=/absolute/path/to/Android/sdk`.
-
-You don't need to study the code in advance. Reading `README.md` and `AGENTS.md` is enough.
+Get your machine ready a few days before: follow **Before your interview** in `README.md`. You'll get
+the link to this repository at the start of the interview; then you clone it, sync Gradle and run
+the app. You don't need to study the code in advance.
 
 ## What we look at
 
